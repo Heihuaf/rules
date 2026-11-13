@@ -5,6 +5,7 @@ payload:
   - PROCESS-NAME,Client-Win64-Shipping.exe
   - PROCESS-NAME,KRSDKExternal.exe
   - PROCESS-NAME,KRWebView.exe
+  - PROCESS-NAME,KRWebRender.exe
   - PROCESS-NAME,com.kurogame.wutheringwaves.global
   - DOMAIN,sdkapi.kurogame-service.xyz
   - DOMAIN,sdkapi.kurogame-service.com
