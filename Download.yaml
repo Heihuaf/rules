@@ -5,8 +5,10 @@ payload:
   - DOMAIN-SUFFIX,objects.githubusercontent.com
   - DOMAIN-SUFFIX,userstorage.mega.co.nz
   - DOMAIN,c1fr-b.cdn.cr
-  - DOMAIN,c1fr-b.cdn.cr
   - DOMAIN-SUFFIX,patreonusercontent.com
+  # Google Drive
+  - DOMAIN,drive.usercontent.google.com
+  - DOMAIN-SUFFIX,docs.googleusercontent.com
   ## PikPak
   - DOMAIN,access.pikpakdrive.com,REJECT
   - DOMAIN,access.mypikpak.net,REJECT
@@ -23,7 +25,7 @@ payload:
   - DOMAIN,mikoto.iwara.tv
   - DOMAIN,hime.iwara.tv
   - DOMAIN,vdownload.hembed.com
-  
+
   - GEOSITE,category-android-app-download
   - GEOSITE,category-entertainment
   - GEOSITE,category-game-platforms-download
