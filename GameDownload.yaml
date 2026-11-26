@@ -5,7 +5,6 @@ payload:
   - DOMAIN,hw-pcdownload-aws.aki-game.net
   - DOMAIN,pcdownload-huoshan.aki-game.net
   - DOMAIN,cdn-huoshan-hw-mc.aki-game.net
-  - DOMAIN,cdn-huoshan-hw-mc.aki-game.net
   - DOMAIN,cdn-akamai-hw-mc.aki-game.net
   - DOMAIN,cdn-qcloud-hw-mc.aki-game.net
   - DOMAIN,cdn-aws-hw-mc.aki-game.net
@@ -25,3 +24,7 @@ payload:
   - PROCESS-NAME,NTEGlobalGame.exe
   # ba
   - DOMAIN,ba.dn.nexoncdn.co.kr
+  # ap
+  - DOMAIN,l2-syncstation-rgn1.jimi-global.com
+  - DOMAIN,l1-prod-patch-all-p3-cht.jimi-global.com
+  - DOMAIN-REGEX,^l\d+-.*(?:syncstation|patch).*\.jimi-global\.com$

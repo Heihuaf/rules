@@ -23,3 +23,7 @@ payload:
   # ba
   - PROCESS-NAME,BlueArchive.exe
   - PROCESS-NAME,com.nexon.bluearchive
+  # ap
+  - DOMAIN-SUFFIX,jimi-global.com
+  - DOMAIN-SUFFIX,listdl.com
+  - PROCESS-NAME,AzurPromilia.exe
