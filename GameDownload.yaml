@@ -28,3 +28,6 @@ payload:
   - DOMAIN,l2-syncstation-rgn1.jimi-global.com
   - DOMAIN,l1-prod-patch-all-p3-cht.jimi-global.com
   - DOMAIN-REGEX,^l\d+-.*(?:syncstation|patch).*\.jimi-global\.com$
+  # ap-jp
+  - DOMAIN,launcher-pkg-azupro-jp.yo-star.com
+  - DOMAIN-REGEX,^launcher-pkg-.*\.yo-star\.com$
