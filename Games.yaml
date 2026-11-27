@@ -26,9 +26,15 @@ payload:
   # ap
   - DOMAIN-SUFFIX,jimi-global.com
   - DOMAIN-SUFFIX,listdl.com
+  - DOMAIN,data-ali-sg-prod-game.ap-southeast-1.log.aliyuncs.com
+  - DOMAIN,data-ali-sg-prod-platform.ap-southeast-1.log.aliyuncs.com
   - PROCESS-NAME,AzurPromilia.exe
   # ap-jp
   - DOMAIN-SUFFIX,azurpromilia.jp
   - DOMAIN-SUFFIX,yostarplat.com
   - DOMAIN-SUFFIX,yo-star.com
+  - DOMAIN,yostar-oversea-client-logging.ap-southeast-1.log.aliyuncs.com
+  - DOMAIN,yostar-oversea-launcher-logging.ap-southeast-1.log.aliyuncs.com
+  - PROCESS-NAME,AZUPRO_JP_Gamelauncher.exe
+  - PROCESS-NAME,Vuplex WebView.vuplex
   - PROCESS-NAME,AzurPromiliaJP.exe
