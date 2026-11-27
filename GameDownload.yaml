@@ -31,3 +31,4 @@ payload:
   # ap-jp
   - DOMAIN,launcher-pkg-azupro-jp.yo-star.com
   - DOMAIN-REGEX,^launcher-pkg-.*\.yo-star\.com$
+  - DOMAIN,pjs-static.azurpromilia.jp

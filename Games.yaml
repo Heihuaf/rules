@@ -27,3 +27,8 @@ payload:
   - DOMAIN-SUFFIX,jimi-global.com
   - DOMAIN-SUFFIX,listdl.com
   - PROCESS-NAME,AzurPromilia.exe
+  # ap-jp
+  - DOMAIN-SUFFIX,azurpromilia.jp
+  - DOMAIN-SUFFIX,yostarplat.com
+  - DOMAIN-SUFFIX,yo-star.com
+  - PROCESS-NAME,AzurPromiliaJP.exe

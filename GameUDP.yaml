@@ -44,5 +44,7 @@ payload:
   # - AND,((PROCESS-NAME,com.nexon.bluearchive),(NETWORK,UDP))
   ### ap
   - AND,((PROCESS-NAME,AzurPromilia.exe),(NETWORK,UDP))
+  ### ap-jp
+  - AND,((PROCESS-NAME,AzurPromiliaJP.exe),(NETWORK,UDP))
 
 
