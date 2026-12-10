@@ -9,6 +9,16 @@ payload:
   # Google Drive
   - DOMAIN,drive.usercontent.google.com
   - DOMAIN-SUFFIX,docs.googleusercontent.com
+  # Google Photos
+  - PROCESS-NAME,com.google.android.apps.photos
+  - DOMAIN,photos.google.com
+  - DOMAIN,photosdata-pa.googleapis.com
+  - DOMAIN,photos.googleapis.com
+  - DOMAIN,photos-pa.googleapis.com
+  - DOMAIN,photoslibrary.googleapis.com
+  - DOMAIN,photos-ugc.l.googleusercontent.com
+  - DOMAIN,video-downloads.googleusercontent.com
+  - DOMAIN,lh3.googleusercontent.com
   ## PikPak
   - DOMAIN,access.pikpakdrive.com,REJECT
   - DOMAIN,access.mypikpak.net,REJECT
