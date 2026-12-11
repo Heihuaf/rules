@@ -46,5 +46,7 @@ payload:
   - AND,((PROCESS-NAME,AzurPromilia.exe),(NETWORK,UDP))
   ### ap-jp
   - AND,((PROCESS-NAME,AzurPromiliaJP.exe),(NETWORK,UDP))
+  ### sp (Silver Palace)
+  - AND,((PROCESS-NAME,SilverPalaceClient-Win64-Shipping.exe),(NETWORK,UDP))
 
 

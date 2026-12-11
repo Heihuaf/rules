@@ -32,3 +32,7 @@ payload:
   - DOMAIN,launcher-pkg-azupro-jp.yo-star.com
   - DOMAIN-REGEX,^launcher-pkg-.*\.yo-star\.com$
   - DOMAIN,pjs-static.azurpromilia.jp
+  # sp (Silver Palace)
+  - DOMAIN,spcdnprod.silverpalacegame.com
+  - DOMAIN,p7m2vn8h.elementagames.com
+  - DOMAIN,pd-release-asia-hotupdate.silverpalacegame.com

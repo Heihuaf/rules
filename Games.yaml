@@ -38,3 +38,13 @@ payload:
   - PROCESS-NAME,AZUPRO_JP_Gamelauncher.exe
   - PROCESS-NAME,Vuplex WebView.vuplex
   - PROCESS-NAME,AzurPromiliaJP.exe
+  # sp (Silver Palace)
+  - DOMAIN-SUFFIX,silverpalacegame.com
+  - DOMAIN-SUFFIX,elementagames.com
+  - DOMAIN,client-support.happyelements.com
+  - DOMAIN,dyconfigsg.happyelements.com
+  - DOMAIN,pc.perfsight.wetest.net
+  - PROCESS-NAME,SilverPalaceLauncherGlobal.exe
+  - PROCESS-NAME,SilverPalaceMonitorGlobal.exe
+  - PROCESS-NAME,SilverPalaceClient.exe
+  - PROCESS-NAME,SilverPalaceClient-Win64-Shipping.exe
