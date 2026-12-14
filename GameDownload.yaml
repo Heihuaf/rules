@@ -34,5 +34,6 @@ payload:
   - DOMAIN,pjs-static.azurpromilia.jp
   # sp (Silver Palace)
   - DOMAIN,spcdnprod.silverpalacegame.com
+  - DOMAIN,sppkgprod.silverpalacegame.com
   - DOMAIN,p7m2vn8h.elementagames.com
   - DOMAIN,pd-release-asia-hotupdate.silverpalacegame.com
