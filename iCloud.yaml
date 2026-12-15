@@ -1,0 +1,12 @@
+payload:
+  # Apple ID 登录与认证
+  - DOMAIN,gsa.apple.com
+  - DOMAIN,idmsa.apple.com
+  - DOMAIN,appleid.apple.com
+  - DOMAIN,appleid.cdn-apple.com
+  - DOMAIN,account.apple.com
+  # iCloud 服务与内容同步
+  - DOMAIN-SUFFIX,icloud.com
+  - DOMAIN-SUFFIX,icloud-content.com
+  - DOMAIN-SUFFIX,apple-cloudkit.com
+  - DOMAIN-SUFFIX,me.com
