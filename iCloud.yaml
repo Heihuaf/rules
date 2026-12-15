@@ -1,12 +1,26 @@
 payload:
   # Apple ID 登录与认证
   - DOMAIN,gsa.apple.com
+  - DOMAIN,gsas.apple.com
   - DOMAIN,idmsa.apple.com
   - DOMAIN,appleid.apple.com
   - DOMAIN,appleid.cdn-apple.com
   - DOMAIN,account.apple.com
-  # iCloud 服务与内容同步
+  - DOMAIN,auth.apple.com
+  - DOMAIN,gs-loc.apple.com
+  # iCloud 服务、推送与内容同步
   - DOMAIN-SUFFIX,icloud.com
   - DOMAIN-SUFFIX,icloud-content.com
   - DOMAIN-SUFFIX,apple-cloudkit.com
   - DOMAIN-SUFFIX,me.com
+  - DOMAIN-SUFFIX,push.apple.com
+  - DOMAIN-SUFFIX,apple-dns.net
+  # Windows iCloud 客户端进程（避免登录握手阶段任何辅助请求分流到异地节点）
+  - PROCESS-NAME,iCloudHome.exe
+  - PROCESS-NAME,iCloudDrive.exe
+  - PROCESS-NAME,iCloudPhotos.exe
+  - PROCESS-NAME,iCloudCKKS.exe
+  - PROCESS-NAME,ApplePhotoStreams.exe
+  - PROCESS-NAME,APSDaemon.exe
+  - PROCESS-NAME,iCloudServices.exe
+  - PROCESS-NAME,iCloudPasswords.exe
