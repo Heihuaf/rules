@@ -2,13 +2,15 @@ payload:
   - DOMAIN-SUFFIX,anticheatexpert.com
   # ww
   - DOMAIN,wuwaguide.kurogames.com
+  - PROCESS-NAME,Wuthering Waves.exe
   - PROCESS-NAME,Client-Win64-Shipping.exe
   - PROCESS-NAME,KRSDKExternal.exe
+  - PROCESS-NAME,KRWebClient.exe
   - PROCESS-NAME,KRWebView.exe
   - PROCESS-NAME,KRWebRender.exe
   - PROCESS-NAME,com.kurogame.wutheringwaves.global
-  - DOMAIN,sdkapi.kurogame-service.xyz
-  - DOMAIN,sdkapi.kurogame-service.com
+  - DOMAIN-SUFFIX,kurogame-service.xyz
+  - DOMAIN-SUFFIX,kurogame-service.com
   # ark
   - PROCESS-NAME,Endfield.exe
   # nte
